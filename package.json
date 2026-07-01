@@ -1,0 +1,11 @@
+{
+  "name": "nodejs-ci-cd",
+  "version": "1.0.0",
+  "description": "Advanced Jenkins CI/CD demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test",
+    "lint": "node scripts/lint.js"
+  }
+}
